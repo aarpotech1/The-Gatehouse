@@ -1,0 +1,10 @@
+{
+  "app": "The Gatehouse",
+  "version": "3.4.0",
+  "released": "2026-12-31",
+  "notes": [
+    "Each alert has its own sound: the loud first-sale bell, a softer sale chime, a dull thud when a gate shuts, a rising ring when a gate opens, and a double tick for a duplicate listing.",
+    "A sound switch on the Stores tab chooses between all sounds, the bell only, or silence.",
+    "Every sweep is kept in a Sweeps table with its time and what moved, filtered by store, with a clear button for old sweeps."
+  ]
+}
